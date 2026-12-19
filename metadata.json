@@ -1,0 +1,6 @@
+{
+  "name": "Free Dash",
+  "description": "Ритм-платформер в духе Geometry Dash с одним уровнем: куб, кораблик, смена гравитации и финальные шипы. Работает на Android, Ubuntu и Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
